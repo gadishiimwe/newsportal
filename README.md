@@ -3,14 +3,15 @@
 A PHP and MySQLi news publishing application with a public-facing site and an administration area. The project includes the original SQL files, bundled editor and interface assets, and pages for managing published content.
 
 ## Technologies
-
 - PHP with MySQLi
+- SQL (MySQL)
+- HTML
+- CSS
+- JavaScript
 - MySQL
-- HTML, CSS, and JavaScript
-- Bundled TinyMCE editor assets
+- TinyMCE (bundled rich-text editor)
 
 ## Features
-
 - Browse, search, and read news articles
 - Organize posts with categories and subcategories
 - Administration pages for posts, categories, and sub-administrator accounts
@@ -18,7 +19,6 @@ A PHP and MySQLi news publishing application with a public-facing site and an ad
 - Contact, about, and site-content pages
 
 ## Requirements
-
 - Apache with PHP
 - MySQL
 - PHP MySQLi extension
@@ -26,7 +26,6 @@ A PHP and MySQLi news publishing application with a public-facing site and an ad
 XAMPP, WAMP, or an equivalent local PHP/MySQL stack can provide these services.
 
 ## Installation
-
 1. Copy the `newsportal/` directory into your web server's document root.
 2. Create a MySQL database named `newsportal`.
 3. Import [`SQL File/newsportal.sql`](SQL%20File/newsportal.sql) into that database.
