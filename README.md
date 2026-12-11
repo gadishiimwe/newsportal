@@ -1,38 +1,56 @@
 # News Portal
 
-A PHP and MySQLi news publishing application with a public-facing site and an administration area. The project includes the original SQL files, bundled editor and interface assets, and pages for managing published content.
+A web-based news publishing platform with a public reading experience and a dedicated administration area. The application supports publishing and organizing articles, managing categories, and reviewing reader comments.
 
-## Technologies
+## Project Overview
 
-- PHP with MySQLi
-- MySQL
-- HTML, CSS, and JavaScript
-- Bundled TinyMCE editor assets
+The platform connects content publishing and content discovery:
 
-## Features
+- **Readers:** Browse the latest published articles, explore categories, search for stories, and read individual news posts.
+- **Administrators:** Create and manage posts, organize categories and subcategories, oversee comments, and maintain selected website content.
+- **Sub-administrators:** Have dedicated account management within the administration area.
 
-- Browse, search, and read news articles
-- Organize posts with categories and subcategories
-- Administration pages for posts, categories, and sub-administrator accounts
-- Review and moderate comments
-- Contact, about, and site-content pages
+## Key Features
 
-## Requirements
+- Public news feed and article pages
+- Article search
+- Category and subcategory organization
+- News post publishing and management
+- Comment review and moderation
+- Sub-administrator account management
+- About, contact, and website-content pages
+- Rich-text editing assets through the bundled TinyMCE editor
 
-- Apache with PHP
-- MySQL
-- PHP MySQLi extension
+## Technology Stack
 
-XAMPP, WAMP, or an equivalent local PHP/MySQL stack can provide these services.
+- **Backend:** PHP
+- **Database:** MySQL
+- **Database access:** MySQLi
+- **Frontend:** HTML, CSS, JavaScript
+- **Content editing:** TinyMCE
 
-## Installation
+## Main Areas
 
-1. Copy the `newsportal/` directory into your web server's document root.
-2. Create a MySQL database named `newsportal`.
-3. Import [`SQL File/newsportal.sql`](SQL%20File/newsportal.sql) into that database.
-4. Configure the database settings in:
-   - `newsportal/includes/config.php`
-   - `newsportal/admin/includes/config.php`
-5. Open `http://localhost/newsportal/` in a browser. The administration area is at `http://localhost/newsportal/admin/`.
+| Area | Purpose |
+|---|---|
+| Public news portal | Browse, search, and read published articles |
+| Categories | Organize articles into topics and subtopics |
+| Administration | Manage posts, categories, accounts, and comments |
+| Website pages | Maintain informational and contact content |
+| Database | Store articles, categories, comments, and account records |
 
-The project also includes a SQL dump at `newsportal/newsportal.sql`; both original database files are preserved. Use local development credentials in the configuration files. Do not commit production database credentials or real user data.
+## Project Purpose
+
+This project demonstrates the core components of a content-management workflow: creating and organizing articles, presenting them to readers, and maintaining editorial oversight through an administrative interface.
+
+## Developer
+
+**Designed and developed by Gad Ishimwe** — Full-Stack Developer and Digital Product Builder based in Kigali, Rwanda.
+
+- **GitHub:** [@gadishiimwe](https://github.com/gadishiimwe)
+- **Portfolio:** [gadishimwe.vercel.app](https://gadishimwe.vercel.app)
+- **LinkedIn:** [Gad Ishimwe](https://www.linkedin.com/in/gad-ishimwe/)
+
+---
+
+*A PHP and MySQL publishing project focused on article management and content discovery.*
