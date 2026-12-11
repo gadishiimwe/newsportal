@@ -42,15 +42,12 @@ The platform connects content publishing and content discovery:
 ## Project Purpose
 
 This project demonstrates the core components of a content-management workflow: creating and organizing articles, presenting them to readers, and maintaining editorial oversight through an administrative interface.
+---
 
 ## Developer
 
-**Designed and developed by Gad Ishimwe** — Full-Stack Developer and Digital Product Builder based in Kigali, Rwanda.
+**Gad Ishimwe** — Full-Stack Developer and Digital Product Builder based in Kigali, Rwanda.
 
 - **GitHub:** [@gadishiimwe](https://github.com/gadishiimwe)
 - **Portfolio:** [gadishimwe.vercel.app](https://gadishimwe.vercel.app)
 - **LinkedIn:** [Gad Ishimwe](https://www.linkedin.com/in/gad-ishimwe/)
-
----
-
-*A PHP and MySQL publishing project focused on article management and content discovery.*
